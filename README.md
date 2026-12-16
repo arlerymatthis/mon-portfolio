@@ -19,8 +19,8 @@ Si vous préférez une adresse secondaire (`https://VOTRE-COMPTE.github.io/portf
 | `index.html` | la page d'accueil : qui vous êtes, vos projets, votre parcours, vos compétences, votre contact |
 | `style.css` | la mise en page, façon CV LaTeX (moderncv) : fond blanc, une couleur d'accent bleu marine, dates et intitulés dans une colonne de gauche, une seule colonne sur téléphone, version imprimable sur une feuille ; vous n'avez pas besoin d'y toucher |
 | `fonts/` | la police Computer Modern Unicode Sans (CMU Sans Serif), licence SIL Open Font License (`fonts/OFL-CMU.txt`) ; à garder avec le site |
-| `projets/score-defaut.html` | une fiche de projet sur le gabarit du cours ; copiez-la pour chaque projet |
-| `cv/cv.pdf` | un CV d'exemple « CV à venir », à remplacer par le vôtre sous le même nom (voir `cv/README.md`) |
+| `projets/implantation-bornes.html` | la fiche du projet d'étude d'implantation de bornes de recharge |
+| `cv/cv.pdf` | le CV de Matthis Arlery, accessible depuis le lien « CV (PDF) » de la page d'accueil |
 
 ## Ce qui fait la différence pour un recruteur
 
